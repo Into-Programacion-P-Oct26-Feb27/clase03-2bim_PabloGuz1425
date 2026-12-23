@@ -38,3 +38,6 @@ public class Ejemplo01 {
     }
     
 }
+ /*
+En una arreglo bidimencional el .length va a mostrar el numero de filas.
+*/
